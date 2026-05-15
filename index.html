@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammad Tauhid | Engineering Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #0b0f1a;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(59, 130, 246, 0.5);
+            transform: translateY(-5px);
+        }
+
+        .text-gradient {
+            background: linear-gradient(to right, #60a5fa, #3b82f6, #2563eb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: #3b82f6;
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .hero-shape {
+            position: absolute;
+            z-index: -1;
+            filter: blur(80px);
+            border-radius: 50%;
+        }
+
+        .skill-tag {
+            background: rgba(59, 130, 246, 0.1);
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            color: #93c5fd;
+        }
+
+        .profile-img-container {
+            position: relative;
+        }
+
+        .profile-img-container::before {
+            content: '';
+            position: absolute;
+            inset: -10px;
+            border: 2px dashed rgba(59, 130, 246, 0.3);
+            border-radius: 24px;
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="text-slate-300 antialiased">
+
+    <!-- Hero Decoration -->
+    <div class="hero-shape w-64 h-64 bg-blue-600/20 top-20 left-10"></div>
+    <div class="hero-shape w-96 h-96 bg-indigo-600/10 bottom-20 right-10"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-[#0b0f1a]/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center font-bold text-white shadow-lg shadow-blue-600/20">MT</div>
+                <span class="text-xl font-bold text-white tracking-tight hidden sm:block">Mohammad Tauhid</span>
+            </div>
+            <div class="flex space-x-8 text-sm font-semibold uppercase tracking-widest">
+                <a href="#about" class="nav-link text-slate-400 hover:text-white">About</a>
+                <a href="#education" class="nav-link text-slate-400 hover:text-white">Education</a>
+                <a href="#skills" class="nav-link text-slate-400 hover:text-white">Skills</a>
+                <a href="#contact" class="px-5 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition shadow-lg shadow-blue-600/20">Hire Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20 px-6">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+            <div class="order-2 lg:order-1 text-center lg:text-left">
+                <h4 class="text-blue-500 font-bold tracking-[0.3em] uppercase mb-4">CS Engineering Student</h4>
+                <h1 class="text-5xl lg:text-7xl font-extrabold text-white leading-tight mb-6">
+                    Building Bridges Between <span class="text-gradient">Logic</span> & <span class="text-gradient">Finance</span>
+                </h1>
+                <p class="text-lg lg:text-xl text-slate-400 mb-10 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                    A dedicated Computer Science student at COET Akola with a unique specialization in <span class="text-white font-semibold">Banking Systems</span> and <span class="text-white font-semibold">Economics</span>.
+                </p>
+                <div class="flex flex-wrap justify-center lg:justify-start gap-4">
+                    <a href="#contact" class="px-8 py-4 bg-blue-600 text-white rounded-xl font-bold hover:bg-blue-700 transition flex items-center group">
+                        Get In Touch <i class="fas fa-arrow-right ml-3 group-hover:translate-x-1 transition"></i>
+                    </a>
+                    <a href="mailto:tauheemohammad76@gmail.com" class="px-8 py-4 glass-card text-white rounded-xl font-bold flex items-center">
+                        <i class="far fa-envelope mr-3 text-blue-500"></i> Email Me
+                    </a>
+                </div>
+            </div>
+            <div class="order-1 lg:order-2 flex justify-center lg:justify-end">
+                <div class="profile-img-container">
+                    <img src="Tauhidnewimage.jpg" alt="Mohammad Tauhid" 
+                         onerror="this.src='https://via.placeholder.com/400?text=Mohammad+Tauhid'"
+                         class="w-72 h-72 lg:w-[450px] lg:h-[450px] object-cover rounded-2xl shadow-2xl border-4 border-slate-900">
+                    <div class="absolute -bottom-6 -left-6 glass-card p-6 rounded-2xl shadow-2xl">
+                        <div class="flex items-center space-x-4">
+                            <div class="text-4xl font-bold text-blue-500">8.46</div>
+                            <div class="text-xs uppercase font-bold tracking-widest text-slate-500 leading-tight">Current<br>SGPA</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <div class="bg-blue-600/5 border-y border-white/5 py-12">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="text-center">
+                <div class="text-3xl font-bold text-white mb-1">83.20%</div>
+                <div class="text-xs uppercase text-slate-500 font-bold tracking-widest">10th Result</div>
+            </div>
+            <div class="text-center border-l border-white/5">
+                <div class="text-3xl font-bold text-white mb-1">78.17%</div>
+                <div class="text-xs uppercase text-slate-500 font-bold tracking-widest">HSC Result</div>
+            </div>
+            <div class="text-center border-l border-white/5">
+                <div class="text-3xl font-bold text-white mb-1">2nd Year</div>
+                <div class="text-xs uppercase text-slate-500 font-bold tracking-widest">Engineering</div>
+            </div>
+            <div class="text-center border-l border-white/5">
+                <div class="text-3xl font-bold text-white mb-1">Akola</div>
+                <div class="text-xs uppercase text-slate-500 font-bold tracking-widest">Location</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About / Expertise Section -->
+    <section id="about" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-24 items-center">
+            <div>
+                <h2 class="text-4xl font-bold text-white mb-8">Professional <span class="text-blue-500">Overview</span></h2>
+                <p class="text-slate-400 text-lg leading-relaxed mb-6">
+                    I am currently pursuing my Engineering degree in the <strong>Computer Science Department</strong> at the <strong>College of Engineering and Technology, Akola</strong>. My academic journey is fueled by a passion for solving complex computational problems and building scalable software solutions.
+                </p>
+                <p class="text-slate-400 text-lg leading-relaxed mb-8">
+                    What sets me apart is my cross-disciplinary knowledge. I have a <strong>mastery in Mathematics</strong> and possess professional-level knowledge in <strong>Economics and the Banking Sector</strong>. This allows me to design software with a deep understanding of the financial world.
+                </p>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="glass-card p-6 rounded-2xl">
+                        <i class="fas fa-brain text-blue-500 text-2xl mb-4"></i>
+                        <h4 class="text-white font-bold mb-2">Math Expert</h4>
+                        <p class="text-sm text-slate-500">Advanced problem solving & algorithms.</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-2xl">
+                        <i class="fas fa-university text-blue-500 text-2xl mb-4"></i>
+                        <h4 class="text-white font-bold mb-2">Banking Logic</h4>
+                        <p class="text-sm text-slate-500">Understanding of financial ecosystems.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="space-y-4">
+                    <div class="glass-card h-48 rounded-2xl flex flex-col justify-center items-center p-6 text-center">
+                        <div class="text-4xl mb-4">💻</div>
+                        <h5 class="text-white font-bold">Coding</h5>
+                    </div>
+                    <div class="glass-card h-64 rounded-2xl flex flex-col justify-center items-center p-6 text-center">
+                        <div class="text-4xl mb-4">📊</div>
+                        <h5 class="text-white font-bold">Economics</h5>
+                    </div>
+                </div>
+                <div class="space-y-4 pt-8">
+                    <div class="glass-card h-64 rounded-2xl flex flex-col justify-center items-center p-6 text-center">
+                        <div class="text-4xl mb-4">🔢</div>
+                        <h5 class="text-white font-bold">Mathematics</h5>
+                    </div>
+                    <div class="glass-card h-48 rounded-2xl flex flex-col justify-center items-center p-6 text-center">
+                        <div class="text-4xl mb-4">🏢</div>
+                        <h5 class="text-white font-bold">Banking</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-32 px-6 bg-slate-900/30">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl font-bold text-white mb-4">Technical <span class="text-blue-500">Arsenal</span></h2>
+                <p class="text-slate-500">Expertise in modern programming and domain knowledge</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Coding -->
+                <div class="glass-card p-10 rounded-3xl">
+                    <h3 class="text-xl font-bold text-white mb-8 flex items-center">
+                        <i class="fas fa-code text-blue-500 mr-4"></i> Languages
+                    </h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="skill-tag px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider">Java</span>
+                        <span class="skill-tag px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider">Python</span>
+                        <span class="skill-tag px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider">C++</span>
+                        <span class="skill-tag px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider">JavaScript</span>
+                        <span class="skill-tag px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider">PHP</span>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="glass-card p-10 rounded-3xl">
+                    <h3 class="text-xl font-bold text-white mb-8 flex items-center">
+                        <i class="fas fa-globe text-blue-500 mr-4"></i> Web Stack
+                    </h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="skill-tag px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider">React.js</span>
+                        <span class="skill-tag px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider">HTML5</span>
+                        <span class="skill-tag px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider">CSS3</span>
+                        <span class="skill-tag px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider">Tailwind CSS</span>
+                    </div>
+                </div>
+
+                <!-- Domain -->
+                <div class="glass-card p-10 rounded-3xl">
+                    <h3 class="text-xl font-bold text-white mb-8 flex items-center">
+                        <i class="fas fa-layer-group text-blue-500 mr-4"></i> Core Domains
+                    </h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="skill-tag px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider">Mathematics</span>
+                        <span class="skill-tag px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider">Economics</span>
+                        <span class="skill-tag px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider">Banking Sector</span>
+                        <span class="skill-tag px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider">FinTech</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Timeline Section -->
+    <section id="education" class="py-32 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold text-white text-center mb-20">Academic <span class="text-blue-500">Excellence</span></h2>
+            
+            <div class="space-y-12">
+                <!-- Engineering -->
+                <div class="flex flex-col md:flex-row gap-8 relative">
+                    <div class="md:w-1/4">
+                        <div class="text-blue-500 font-bold text-xl uppercase tracking-widest">Current</div>
+                        <div class="text-slate-500 text-sm">2024 - 2028</div>
+                    </div>
+                    <div class="md:w-3/4 glass-card p-8 rounded-2xl border-l-4 border-blue-500">
+                        <h3 class="text-2xl font-bold text-white mb-2">B.E. Computer Science & Engineering</h3>
+                        <p class="text-slate-400 mb-4">College of Engineering and Technology (COET), Akola</p>
+                        <div class="flex items-center text-blue-400 font-bold">
+                            <i class="fas fa-star mr-2"></i> 4th Semester SGPA: 8.46
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HSC -->
+                <div class="flex flex-col md:flex-row gap-8 relative">
+                    <div class="md:w-1/4">
+                        <div class="text-slate-400 font-bold text-xl uppercase tracking-widest">HSC</div>
+                        <div class="text-slate-500 text-sm">Graduated 2024</div>
+                    </div>
+                    <div class="md:w-3/4 glass-card p-8 rounded-2xl">
+                        <h3 class="text-2xl font-bold text-white mb-2">Higher Secondary Certificate</h3>
+                        <p class="text-slate-400 mb-4">Science Stream</p>
+                        <div class="flex items-center text-slate-300 font-bold">
+                            <i class="fas fa-check-circle mr-2 text-slate-500"></i> Percentage: 78.17%
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SSC -->
+                <div class="flex flex-col md:flex-row gap-8 relative">
+                    <div class="md:w-1/4">
+                        <div class="text-slate-400 font-bold text-xl uppercase tracking-widest">SSC</div>
+                        <div class="text-slate-500 text-sm">Graduated 2022</div>
+                    </div>
+                    <div class="md:w-3/4 glass-card p-8 rounded-2xl">
+                        <h3 class="text-2xl font-bold text-white mb-2">Secondary School Certificate</h3>
+                        <p class="text-slate-400 mb-4">General Academics</p>
+                        <div class="flex items-center text-slate-300 font-bold">
+                            <i class="fas fa-check-circle mr-2 text-slate-500"></i> Percentage: 83.20%
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-32 px-6">
+        <div class="max-w-5xl mx-auto glass-card p-12 lg:p-20 rounded-[40px] overflow-hidden relative">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-blue-600/10 blur-3xl -z-10"></div>
+            
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-white mb-6">Let's start a <span class="text-blue-500">conversation</span></h2>
+                    <p class="text-slate-400 text-lg mb-10 leading-relaxed">
+                        I am currently looking for internship opportunities and collaborative technical projects. Feel free to reach out for a professional discussion.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-6 group">
+                            <div class="w-14 h-14 bg-blue-600/10 rounded-2xl flex items-center justify-center group-hover:bg-blue-600 transition duration-300">
+                                <i class="fas fa-envelope text-blue-500 text-xl group-hover:text-white"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs uppercase font-bold tracking-widest text-slate-500 mb-1">Email Address</p>
+                                <a href="mailto:tauheemohammad76@gmail.com" class="text-lg font-bold text-white hover:text-blue-400 transition">tauheemohammad76@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-6 group">
+                            <div class="w-14 h-14 bg-blue-600/10 rounded-2xl flex items-center justify-center group-hover:bg-blue-600 transition duration-300">
+                                <i class="fas fa-map-marker-alt text-blue-500 text-xl group-hover:text-white"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs uppercase font-bold tracking-widest text-slate-500 mb-1">Location</p>
+                                <p class="text-lg font-bold text-white">Akola, Maharashtra, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="space-y-4" onsubmit="event.preventDefault(); alert('Message feature would be connected to a backend in a real environment. Please use the direct email link!');">
+                    <div class="grid grid-cols-2 gap-4">
+                        <input type="text" placeholder="Full Name" class="bg-white/5 border border-white/10 rounded-xl px-6 py-4 text-white focus:outline-none focus:border-blue-500 transition">
+                        <input type="email" placeholder="Email Address" class="bg-white/5 border border-white/10 rounded-xl px-6 py-4 text-white focus:outline-none focus:border-blue-500 transition">
+                    </div>
+                    <input type="text" placeholder="Subject" class="w-full bg-white/5 border border-white/10 rounded-xl px-6 py-4 text-white focus:outline-none focus:border-blue-500 transition">
+                    <textarea placeholder="Your Message" rows="5" class="w-full bg-white/5 border border-white/10 rounded-xl px-6 py-4 text-white focus:outline-none focus:border-blue-500 transition"></textarea>
+                    <button type="submit" class="w-full py-4 bg-blue-600 text-white font-bold rounded-xl hover:bg-blue-700 transition shadow-xl shadow-blue-600/20 uppercase tracking-widest text-sm">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/5 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-blue-600/20 rounded-lg flex items-center justify-center font-bold text-blue-500">T</div>
+                <span class="text-sm font-bold text-white tracking-widest uppercase">Tauhid</span>
+            </div>
+            <div class="flex space-x-6 text-slate-500">
+                <a href="#" class="hover:text-blue-500 transition"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="hover:text-blue-500 transition"><i class="fab fa-github"></i></a>
+                <a href="#" class="hover:text-blue-500 transition"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p class="text-slate-500 text-xs uppercase tracking-widest">
+                &copy; 2024 Mohammad Tauhid. Built with Code & Logic.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Simple scroll reveal effect
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                const sectionTop = section.getBoundingClientRect().top;
+                if (sectionTop < window.innerHeight - 100) {
+                    section.classList.add('opacity-100');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
